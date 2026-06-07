@@ -1,0 +1,134 @@
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libFLAC-8.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libjpeg-9.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libmodplug-1.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libmpg123-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libogg-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libopus-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libopusfile-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libpng16-16.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libtiff-5.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libvorbis-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\libwebp-7.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\SDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\SDL2_image.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\SDL2_mixer.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\SDL2_ttf.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\zlib1.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\ProyectoSDL2.exe
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\arial.ttf
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\bullet.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\calabaza0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\calabaza1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\calabaza2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\calabaza3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\esqueleto0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\esqueleto1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\esqueleto2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\esqueleto3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\golem0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\golem1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\golem2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\golem3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\tirador0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\tirador1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\tirador2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\enemy\tirador3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\fondo.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\MainMenu.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\Pantallas\FondoNivel.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\Pantallas\GameOver.jpeg
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\Pantallas\InicioMenu.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\Pantallas\VICTOR.jpeg
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\PLAYER.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\powerup.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\Shield.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\ship.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\assets\slowingDown.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\Fonts\arial.ttf
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\ProyectoSDL2.deps.json
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\ProyectoSDL2.runtimeconfig.json
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\ProyectoSDL2.pdb
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\bin\Debug\net8.0\Sayers.SDL2.Core.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.csproj.AssemblyReference.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.AssemblyInfoInputs.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.AssemblyInfo.cs
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.csproj.CoreCompileInputs.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\Proyecto.EB9C087C.Up2Date
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\refint\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.pdb
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ProyectoSDL2.genruntimeconfig.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Proyecto Clase 9 - Navarrete\Proyecto Clase 8\obj\Debug\net8.0\ref\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libFLAC-8.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libjpeg-9.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libmodplug-1.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libmpg123-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libogg-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libopus-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libopusfile-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libpng16-16.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libtiff-5.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libvorbis-0.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\libwebp-7.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\SDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\SDL2_image.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\SDL2_mixer.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\SDL2_ttf.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\zlib1.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\ProyectoSDL2.exe
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\arial.ttf
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\bullet.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\calabaza0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\calabaza1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\calabaza2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\calabaza3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\esqueleto0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\esqueleto1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\esqueleto2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\esqueleto3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\golem0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\golem1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\golem2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\golem3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\tirador0.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\tirador1.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\tirador2.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\enemy\tirador3.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\fondo.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\MainMenu.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\Pantallas\FondoNivel.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\Pantallas\GameOver.jpeg
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\Pantallas\InicioMenu.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\Pantallas\VICTOR.jpeg
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\PLAYER.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\powerup.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\Shield.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\ship.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\assets\slowingDown.png
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\Fonts\arial.ttf
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\ProyectoSDL2.deps.json
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\ProyectoSDL2.runtimeconfig.json
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\ProyectoSDL2.pdb
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\bin\Debug\net8.0\Sayers.SDL2.Core.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.csproj.AssemblyReference.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.AssemblyInfoInputs.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.AssemblyInfo.cs
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.csproj.CoreCompileInputs.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\Proyecto.EB9C087C.Up2Date
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\refint\ProyectoSDL2.dll
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.pdb
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ProyectoSDL2.genruntimeconfig.cache
+C:\Users\alu764\Downloads\EntregaGrupal_Miño_Navarrete_Ferreira\Frenesi\EntregaFinal\obj\Debug\net8.0\ref\ProyectoSDL2.dll
